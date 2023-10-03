@@ -1,0 +1,89 @@
+**Flowgorithm vers.3.5.1** open windows/parameters/app & fonct /search insomnia
+Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts
+link : http://www.flowgorithm.org/download/
+process : download flowgorithm 3.5.1 windows 64-bit installer (zip file) 
+          install Flowgorithm installer
+difficulty : easy to install
+update : Go to website and watch the last site news for upgrade the last version
+
+
+
+**Visual Studio Code version.16.11.30** open windows/parameters/app & fonct /search insomnia
+Visual Studio Code is a source code editor that can be used with a variety of programming languages
+link : https://code.visualstudio.com/
+process : click on download on the first page and select VSC for Windows 
+difficulty : you need to select additional task
+update : go to website and click update for select the last version or possibility to update automatically
+its possible to see some extension on the website ans you can install them directly with the application
+
+
+
+**Nodejs version.18.18.0** open windows/parameters/app & fonct /search insomnia
+Node.js is a single-threaded, open-source, cross-platform runtime for building fast applications
+and scalable on the server side and in the network
+link : https://nodejs.org/fr
+process : go to the website and click download tab and select windows
+update : directly in the website in the actuality tab
+difficulty : easy to install
+you can to be inform about informations with the communauty in github to talk about node js problems or IRC irc.libera.chat or social network twitter count nodejs
+
+
+**insomnia version.8.1.0** open windows/parameters/app & fonct /search insomnia
+Insomnia is an application that allows you to test APIs and create OpenAPI documents
+link : https://insomnia.rest/download
+process : on homepage dowload the application for windows
+update : open the application and you can upgrade the version by clicking upgrade button
+difficulty : easy to install and open because directly install on the desktop
+
+**Eclipse version.2023-09 (4.29.0)** open eclipse / help / About Eclipse IDE
+Eclipse is a free and complete IT development environment, offering numerous projects and plugins.
+Eclipse allows you to model algorithms, program components, test them and accept them.
+link : https://www.eclipse.org/downloads/packages/release/2022-06/r/eclipse-ide-enterprise-java-and-web-developers
+process : select the download link for windows x64 and wait the zip file
+update : open eclipse / help / check fo updates
+difficulty : there are a another download link in the same page
+             not easy to upload the update
+
+
+**StarUML version.6.0.1** open windows/parameters/app & fonct /search starulm
+StarUML is a software engineering tool dedicated to UML modeling.
+link : https://staruml.io/download/
+process : download windows version
+update : poissibility to add extension directly in the software and StarUML checks latest updates and install automatically
+difficulty : easy to install
+
+
+**Dbeaver Community version.23.2.1** open windows/parameters/app & fonct /search Dbeaver or when open the software its indicated
+DBeaver Community Edition (CE) is free and open source software that makes it easy to work with databases
+link : https://dbeaver.io/download/
+process : click download tab & select dbeaver community and install windows version
+update : ?????
+difficulty : easy to install
+
+
+**Git pour Windows version.2.42.0.2** open windows/parameters/app & fonct /search Git
+Git is a development tool that helps a team of developers manage changes to source code over time
+link : https://git-scm.com/downloads
+process : click the last version directly homepage 
+update : ?????
+difficulty : different Git (bash/CMD / GUI) and i don't know witch one to use
+
+
+**VirtualBox version 7.0.10** open windows/parameters/app & fonct /search virtualbox or see it in the help of application in about virtualbox
+VirtualBox is Oracle's free, open source, cross-platform virtualization software. This allows you to host one or
+multiple virtual machines, with different operating systems
+link : https://www.virtualbox.org/wiki/Downloads
+process : select download and look for platform packages version and click windows hosts. application shortcut install on the desktop
+update : open the application go to file and update search
+difficulty : not easy to understand what version to select. need to be careful when you read the download page
+             difficult to personalize the installation and know what's the point
+
+
+**Filezilla version.3.65.0** open windows/parameters/app & fonct /search filezilla or see it in the help of application in about filezilla
+FileZilla is an FTP (File Transfer Protocol) client that allows you to upload and download files to a remote server,
+in particular the elements of a website with a host
+link : https://filezilla-project.org/download.php?platform=win64
+update : open the application click to help and update search
+difficulty : 
+
+
