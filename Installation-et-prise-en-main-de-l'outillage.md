@@ -110,6 +110,11 @@ process : click download putty and select packages files MSI 64bit x86
 update : If we would like to be told when new releases of PuTTY come out, you need subscribe to the PuTTY-announce mailing list
 
 
+**Oracle Java JDK 17 version.17.0.8**
+JKD 17 is the latest version of the programming language
+link : https://www.oracle.com/fr/java/technologies/downloads/#jdk17-windows
+difficulty : how to execute JDK
+
 
 
 
