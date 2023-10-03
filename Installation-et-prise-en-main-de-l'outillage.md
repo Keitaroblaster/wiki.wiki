@@ -84,6 +84,15 @@ FileZilla is an FTP (File Transfer Protocol) client that allows you to upload an
 in particular the elements of a website with a host
 link : https://filezilla-project.org/download.php?platform=win64
 update : open the application click to help and update search
-difficulty : 
+difficulty : not really difficulty to instal but select icon desktop shortcut
 
 
+**Vagrant version.2.3.7** open windows/parameters/app & fonct /search vagrant
+Vagrant is a tool for working with virtual environments
+link : https://www.vagrantup.com/
+process : On the homepage click on download button on top, select windows version AMD64. Change destination folder and choose program files
+update : 
+difficulty : the installing time is too long 
+
+
+**DrawIO Desktop version 22.0.1** 
