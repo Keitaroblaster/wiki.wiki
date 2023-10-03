@@ -92,7 +92,24 @@ Vagrant is a tool for working with virtual environments
 link : https://www.vagrantup.com/
 process : On the homepage click on download button on top, select windows version AMD64. Change destination folder and choose program files
 update : 
-difficulty : the installing time is too long 
+difficulty : the installing time is too long and i don't how to execute this application
 
 
-**DrawIO Desktop version 22.0.1** 
+**DrawIO Desktop version 22.0.2** open windows/parameters/app & fonct /search drawio
+draw.io is a free, online solution for creating diagrams and flowcharts
+link : https://www.drawio.com/
+process : easy to intall or possibility to used drawio directly online with link https://app.diagrams.net/
+update : automatically update
+difficulty : no difficulty
+
+
+**Putty version.0.79.0.0** open windows/parameters/app & fonct /search putty
+PuTTY is a terminal emulator for Windows allowing connection to a remote machine by ssh protocol
+link : https://www.putty.org/
+process : click download putty and select packages files MSI 64bit x86
+update : If we would like to be told when new releases of PuTTY come out, you need subscribe to the PuTTY-announce mailing list
+
+
+
+
+
