@@ -9,7 +9,8 @@
 
 
 
-**Visual Studio Code version.16.11.30** open windows/parameters/app & fonct /search insomnia
+# **Visual Studio Code version.16.11.30** 
+open windows/parameters/app & fonct /search insomnia
 Visual Studio Code is a source code editor that can be used with a variety of programming languages
 link : https://code.visualstudio.com/
 process : click on download on the first page and select VSC for Windows 
