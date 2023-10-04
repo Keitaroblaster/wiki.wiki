@@ -1,10 +1,10 @@
-**Flowgorithm vers.3.5.1** open windows/parameters/app & fonct /search insomnia
-Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts
-link : http://www.flowgorithm.org/download/
-process : download flowgorithm 3.5.1 windows 64-bit installer (zip file) 
+# **Flowgorithm vers.3.5.1** * open windows/parameters/app & fonct /search insomnia
+* Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts
+* **link** : http://www.flowgorithm.org/download/
+* **process **: download flowgorithm 3.5.1 windows 64-bit installer (zip file) 
           install Flowgorithm installer
-difficulty : easy to install
-update : Go to website and watch the last site news for upgrade the last version
+* **difficulty** : easy to install
+* **update** : Go to website and watch the last site news for upgrade the last version
 
 
 
