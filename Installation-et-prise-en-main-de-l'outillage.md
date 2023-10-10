@@ -1,7 +1,7 @@
 # **Flowgorithm vers.3.5.1** 
 * open windows/parameters/app & fonct /search insomnia
 * Flowgorithm is a graphical authoring tool which allows users to write and execute programs using flowcharts
-* ***link**: http://www.flowgorithm.org/download/
+* **link**: http://www.flowgorithm.org/download/
 * **process**: download flowgorithm 3.5.1 windows 64-bit installer (zip file) 
           install Flowgorithm installer
 * **difficulty** : easy to install
@@ -10,12 +10,12 @@
 
 
 # **Visual Studio Code version.16.11.30** 
-open windows/parameters/app & fonct /search insomnia
+* open windows/parameters/app & fonct /search insomnia
 Visual Studio Code is a source code editor that can be used with a variety of programming languages
-link : https://code.visualstudio.com/
-process : click on download on the first page and select VSC for Windows 
-difficulty : you need to select additional task
-update : go to website and click update for select the last version or possibility to update automatically
+* link : https://code.visualstudio.com/
+* process : click on download on the first page and select VSC for Windows 
+* difficulty : you need to select additional task
+* update : go to website and click update for select the last version or possibility to update automatically
 its possible to see some extension on the website ans you can install them directly with the application
 
 
