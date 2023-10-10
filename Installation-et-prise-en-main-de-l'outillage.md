@@ -127,5 +127,6 @@ difficulty : how to execute JDK
 
 
 
-![image](https://github.com/Keitaroblaster/wiki/assets/137165680/9e1a1f6b-0dae-4e8c-a0d1-aa74caab50dc)
+
+
 
