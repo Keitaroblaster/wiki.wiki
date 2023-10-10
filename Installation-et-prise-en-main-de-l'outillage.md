@@ -20,7 +20,8 @@ its possible to see some extension on the website ans you can install them direc
 
 
 
-**Nodejs version.18.18.0** open windows/parameters/app & fonct /search insomnia
+# **Nodejs version.18.18.0** 
+open windows/parameters/app & fonct /search insomnia
 Node.js is a single-threaded, open-source, cross-platform runtime for building fast applications
 and scalable on the server side and in the network
 link : https://nodejs.org/fr
@@ -30,14 +31,16 @@ difficulty : easy to install
 you can to be inform about informations with the communauty in github to talk about node js problems or IRC irc.libera.chat or social network twitter count nodejs
 
 
-**insomnia version.8.1.0** open windows/parameters/app & fonct /search insomnia
+# **insomnia version.8.1.0** 
+open windows/parameters/app & fonct /search insomnia
 Insomnia is an application that allows you to test APIs and create OpenAPI documents
 link : https://insomnia.rest/download
 process : on homepage dowload the application for windows
 update : open the application and you can upgrade the version by clicking upgrade button
 difficulty : easy to install and open because directly install on the desktop
 
-**Eclipse version.2023-09 (4.29.0)** open eclipse / help / About Eclipse IDE
+# **Eclipse version.2023-09 (4.29.0)** 
+open eclipse / help / About Eclipse IDE
 Eclipse is a free and complete IT development environment, offering numerous projects and plugins.
 Eclipse allows you to model algorithms, program components, test them and accept them.
 link : https://www.eclipse.org/downloads/packages/release/2022-06/r/eclipse-ide-enterprise-java-and-web-developers
@@ -47,7 +50,8 @@ difficulty : there are a another download link in the same page
              not easy to upload the update
 
 
-**StarUML version.6.0.1** open windows/parameters/app & fonct /search starulm
+# **StarUML version.6.0.1** 
+open windows/parameters/app & fonct /search starulm
 StarUML is a software engineering tool dedicated to UML modeling.
 link : https://staruml.io/download/
 process : download windows version
@@ -55,7 +59,8 @@ update : poissibility to add extension directly in the software and StarUML chec
 difficulty : easy to install
 
 
-**Dbeaver Community version.23.2.1** open windows/parameters/app & fonct /search Dbeaver or when open the software its indicated
+# **Dbeaver Community version.23.2.1** 
+open windows/parameters/app & fonct /search Dbeaver or when open the software its indicated
 DBeaver Community Edition (CE) is free and open source software that makes it easy to work with databases
 link : https://dbeaver.io/download/
 process : click download tab & select dbeaver community and install windows version
@@ -63,7 +68,8 @@ update : ?????
 difficulty : easy to install
 
 
-**Git pour Windows version.2.42.0.2** open windows/parameters/app & fonct /search Git
+# **Git pour Windows version.2.42.0.2** 
+open windows/parameters/app & fonct /search Git
 Git is a development tool that helps a team of developers manage changes to source code over time
 link : https://git-scm.com/downloads
 process : click the last version directly homepage 
@@ -71,7 +77,8 @@ update : ?????
 difficulty : different Git (bash/CMD / GUI) and i don't know witch one to use
 
 
-**VirtualBox version 7.0.10** open windows/parameters/app & fonct /search virtualbox or see it in the help of application in about virtualbox
+# **VirtualBox version 7.0.10** 
+open windows/parameters/app & fonct /search virtualbox or see it in the help of application in about virtualbox
 VirtualBox is Oracle's free, open source, cross-platform virtualization software. This allows you to host one or
 multiple virtual machines, with different operating systems
 link : https://www.virtualbox.org/wiki/Downloads
@@ -81,7 +88,8 @@ difficulty : not easy to understand what version to select. need to be careful w
              difficult to personalize the installation and know what's the point
 
 
-**Filezilla version.3.65.0** open windows/parameters/app & fonct /search filezilla or see it in the help of application in about filezilla
+# **Filezilla version.3.65.0** 
+open windows/parameters/app & fonct /search filezilla or see it in the help of application in about filezilla
 FileZilla is an FTP (File Transfer Protocol) client that allows you to upload and download files to a remote server,
 in particular the elements of a website with a host
 link : https://filezilla-project.org/download.php?platform=win64
@@ -89,7 +97,8 @@ update : open the application click to help and update search
 difficulty : not really difficulty to instal but select icon desktop shortcut
 
 
-**Vagrant version.2.3.7** open windows/parameters/app & fonct /search vagrant
+# **Vagrant version.2.3.7** 
+open windows/parameters/app & fonct /search vagrant
 Vagrant is a tool for working with virtual environments
 link : https://www.vagrantup.com/
 process : On the homepage click on download button on top, select windows version AMD64. Change destination folder and choose program files
@@ -97,7 +106,8 @@ update :
 difficulty : the installing time is too long and i don't how to execute this application
 
 
-**DrawIO Desktop version 22.0.2** open windows/parameters/app & fonct /search drawio
+# **DrawIO Desktop version 22.0.2** 
+open windows/parameters/app & fonct /search drawio
 draw.io is a free, online solution for creating diagrams and flowcharts
 link : https://www.drawio.com/
 process : easy to intall or possibility to used drawio directly online with link https://app.diagrams.net/
@@ -105,14 +115,15 @@ update : automatically update
 difficulty : no difficulty
 
 
-**Putty version.0.79.0.0** open windows/parameters/app & fonct /search putty
+# **Putty version.0.79.0.0** 
+open windows/parameters/app & fonct /search putty
 PuTTY is a terminal emulator for Windows allowing connection to a remote machine by ssh protocol
 link : https://www.putty.org/
 process : click download putty and select packages files MSI 64bit x86
 update : If we would like to be told when new releases of PuTTY come out, you need subscribe to the PuTTY-announce mailing list
 
 
-**Oracle Java JDK 17 version.17.0.8**
+# **Oracle Java JDK 17 version.17.0.8**
 JKD 17 is the latest version of the programming language
 link : https://www.oracle.com/fr/java/technologies/downloads/#jdk17-windows
 difficulty : how to execute JDK
