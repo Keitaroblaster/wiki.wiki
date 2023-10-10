@@ -126,6 +126,11 @@ JKD 17 is the latest version of the programming language
 
 
 
+![image](https://github.com/Keitaroblaster/wiki/assets/137165680/4f6bb17f-6bec-47e5-a4f6-6caa41ad5067)
+
+
+
+
 
 
 
