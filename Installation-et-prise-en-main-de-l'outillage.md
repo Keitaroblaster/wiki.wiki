@@ -33,7 +33,7 @@
 * **How to see the version**: open windows/parameters/app & fonct /search insomnia
 * **_Insomnia is an application that allows you to test APIs and create OpenAPI documents._**
 * **link to download**: https://insomnia.rest/download
-* **How to install**: on homepage dowload the application for windows
+* **How to install**: on homepage click on "Get Started for Free" and choose Free and click on "Sign Up", subscribe with you github account, put your id and passeword and click dowload the application for windows
 * **How to update**: open the application and you can upgrade the version by clicking upgrade button
 * **difficulty level**: easy to install and open because directly install on the desktop
 
